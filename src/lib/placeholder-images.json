@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Busy construction site in Colombia",
+      "imageUrl": "https://picsum.photos/seed/cubo-hero/1200/800",
+      "imageHint": "construction worker"
+    },
+    {
+      "id": "worker-1",
+      "description": "Professional painter",
+      "imageUrl": "https://picsum.photos/seed/painter/400/400",
+      "imageHint": "painter worker"
+    },
+    {
+      "id": "worker-2",
+      "description": "Master plumber",
+      "imageUrl": "https://picsum.photos/seed/plumber/400/400",
+      "imageHint": "plumber"
+    },
+    {
+      "id": "project-1",
+      "description": "Residential renovation project",
+      "imageUrl": "https://picsum.photos/seed/renovation/600/400",
+      "imageHint": "house renovation"
+    },
+    {
+      "id": "material-1",
+      "description": "High-quality cement bags",
+      "imageUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=300&q=80",
+      "imageHint": "cement bags"
+    },
+    {
+      "id": "terreno-1",
+      "description": "Vacant lot for development",
+      "imageUrl": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&h=400&q=80",
+      "imageHint": "land property"
+    }
+  ]
+}
